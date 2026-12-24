@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+**/.env
+**/.env.*
+**/.auth-secret
+**/*.db
+**/__pycache__/
+**/*.py[cod]
+frontend/node_modules/
+frontend/dist/
+**/.venv/
+**/venv/
+**/*.pem
+**/*.key
